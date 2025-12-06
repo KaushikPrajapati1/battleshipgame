@@ -19,6 +19,7 @@ defmodule Battleshipgame.Application do
 
     # See https://hexdocs.pm/elixir/Supervisor.html
     # for other strategies and supported options
+# this is a test file.s asdsf
     opts = [strategy: :one_for_one, name: Battleshipgame.Supervisor]
     Supervisor.start_link(children, opts)
   end
